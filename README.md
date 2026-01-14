@@ -1,9 +1,10 @@
-<div align="center">
-  <img src="scripts/assets/app_icon.png" width="100" alt="SystemVibe Icon">
-  <h1>SystemVibe</h1>
-  <p>A sleek, modern, and native macOS Menu Bar application for real-time system monitoring.</p>
+# <img src="scripts/assets/app_icon.png" width="48" align="center" alt="SystemVibe Icon"> SystemVibe
+
+A sleek, modern, and native macOS Menu Bar application for real-time system monitoring. Designed with a premium aesthetic and high-performance monitoring in mind.
+
+<p align="center">
   <img src=".github/assets/screenshot.png" width="500" alt="SystemVibe Screenshot">
-</div>
+</p>
 
 ## ✨ Features
 
