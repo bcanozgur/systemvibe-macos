@@ -3,7 +3,9 @@
 A sleek, modern, and native macOS Menu Bar application for real-time system monitoring. Designed with a premium aesthetic and high-performance monitoring in mind.
 
 <p align="center">
-  <img src=".github/assets/screenshot.png" width="400" alt="SystemVibe Screenshot">
+  <img src="scripts/assets/app_icon.png" width="128" alt="SystemVibe Icon">
+  <br>
+  <img src=".github/assets/screenshot.png" width="450" alt="SystemVibe Screenshot">
 </p>
 
 ## ✨ Features

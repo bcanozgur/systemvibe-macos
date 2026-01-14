@@ -47,4 +47,14 @@ Icon?
 
 # App-specific
 /SystemVibe/Assets.xcassets/AppIcon.appiconset/*.png
+/SystemVibe/Resources/Assets.xcassets/AppIcon.appiconset/*.png
 !/SystemVibe/Assets.xcassets/AppIcon.appiconset/Contents.json
+!/SystemVibe/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json
+
+# Generated assets
+scripts/assets/*.icns
+scripts/assets/AppIcon.icns
+
+# Temporary DMG files
+SystemVibe_temp.dmg
+dmg_staging/
