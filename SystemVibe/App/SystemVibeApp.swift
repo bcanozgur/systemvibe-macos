@@ -9,7 +9,7 @@ struct SystemVibeApp: App {
             PopoverView()
                 .environmentObject(systemMonitor)
         } label: {
-            Image(systemName: "chart.bar.fill")
+            Image(systemName: "waveform.path.ecg")
                 .symbolRenderingMode(.hierarchical)
         }
         .menuBarExtraStyle(.window)
