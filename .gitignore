@@ -1,0 +1,50 @@
+# Xcode
+#
+# gitignore contributors: code-dot-org, jbinghamjs, illegal-char, jreitmaier, mknecht, fpotter, etc.
+
+## Build results
+build/
+DerivedData/
+*.app
+*.dSYM
+*.framework
+*.o
+*.pyc
+*.xccheckout
+*.xcscmblueprint
+*.xcuserstate
+*.xcactivitylog
+*.xcworkspace
+!default.xcworkspace
+
+## User-specific files
+xcuserdata/
+*.xcuserdatad
+
+## Swift Package Manager
+.build/
+Package.resolved
+
+## IDE - AppCode
+.idea/
+
+## IDE - VS Code
+.vscode/
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Files that might appear in the root of a project
+Icon?
+._*
+
+# Files that should be excluded from Git
+*.dmg
+*.pkg
+*.zip
+
+# App-specific
+/SystemVibe/Assets.xcassets/AppIcon.appiconset/*.png
+!/SystemVibe/Assets.xcassets/AppIcon.appiconset/Contents.json
